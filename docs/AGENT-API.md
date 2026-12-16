@@ -1,9 +1,9 @@
 # ACLP REST API Reference — for AI Agents / Chatbots
 
-> **Persian note (برای کاربر):** این سند عمداً به انگلیسی نوشته شده است، چون مخاطب اصلی آن چت‌بات‌ها و ایجنت‌های هوش مصنوعی هستند که مستندات انگلیسی را قابل‌اعتمادتر پارس می‌کنند. راهنمای فارسی کاربر: `docs/USER-GUIDE.fa.md`. این فایل را در system prompt یا ابزار knowledge چت‌بات خود قرار دهید تا بداند چگونه با سیستم کاربر تعامل کند.
+> **Persian note (برای کاربر):** این سند عمداً به انگلیسی نوشته شده است، چون مخاطب اصلی آن چت‌بات‌ها و ایجنت‌های هوش مصنوعی هستند که مستندات انگلیسی را قابل‌اعتمادتر پارس می‌کنند. راهنمای فارسی کاربر: `docs/USER-GUIDE.fa.md`. آموزش واحدِ سه‌نقشی (مدیر سایت / کاربر / هوش مصنوعی): `docs/TUTORIAL.fa.md` (v2.9.0). این فایل را در system prompt یا ابزار knowledge چت‌بات خود قرار دهید تا بداند چگونه با سیستم کاربر تعامل کند.
 
 Base URL: `https://YOUR-SITE.com/wp-json/aclp/v1`
-Plugin version: 2.8.0 · API namespace: `aclp/v1`
+Plugin version: 2.9.0 · API namespace: `aclp/v1`
 
 > **v2.6.0 — INJECTION-SAFE GUIDE REWRITE + STARTER MESSAGE (DeepSeek field report #2,
 > owner shared the conversation):** the owner handed the guide to DeepSeek as a **FILE
